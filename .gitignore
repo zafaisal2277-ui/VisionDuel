@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+models/
+imagenette*/
+*.tgz
+.env*
+.ipynb_checkpoints/
