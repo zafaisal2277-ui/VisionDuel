@@ -1,0 +1,26 @@
+{
+  "RepViT": {
+    "top1": 402,
+    "top5": 482,
+    "median": 136.96,
+    "p95": 286.14,
+    "bytes": 29519376,
+    "params": 7302796
+  },
+  "SHViT": {
+    "top1": 392,
+    "top5": 478,
+    "median": 60.15,
+    "p95": 131.5,
+    "bytes": 57315548,
+    "params": 14245273
+  },
+  "n": 500,
+  "paired": {
+    "both": 377,
+    "neither": 83,
+    "RepViT": 25,
+    "SHViT": 15
+  },
+  "disagree": 61
+}
